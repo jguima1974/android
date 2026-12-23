@@ -1,28 +1,24 @@
-#ATUALIZACAO: (por Mistral) 1 Dezembro 2026,,,,,,
-#JANELA_APLICADA: 28 Novembro 2026 a 30 Janeiro 2027,,,,,,
-#GERADO_POR: Vibe AI Mistral AI,,,,,,
-#COBERTURA: Sessões de pista de Formula 1 MotoGP WorldSBK e WRC e eventos marítimos (Surf WSL e Vela — incl. Clube Naval Povoense) confirmados por data. Dakar 2027 corrigido para 9-23 de janeiro (partida em Loulé-Faro - Portugal e chegada em Marrakech - Marrocos) conforme decisão ASO. O MEO Rip Curl Pro Portugal (16-25 out) mantém-se por pedido expresso embora fora da janela. SEM VÍRGULAS nos campos nome e local — usar hífen.,,,,,,
+#ATUALIZACAO: (por Mistral) 23 Dezembro 2026,,,,,,
+#JANELA_APLICADA: 20 Dezembro 2026 a 21 Fevereiro 2027,,,,,,
+#COBERTURA: Janela de Inverno — pausa de inverno na F1 (retoma 12 Mar) e MotoGP (retoma 5 Mar). WorldSBK retoma com teste e ronda em Phillip Island (Fev). WRC 2027 confirmado: Monte-Carlo 21-24 Jan. Dakar 2027 com partida em Loulé-Faro (Portugal) a 9 Jan e chegada a Marraquexe a 23 Jan (ASO). Sem horários quando não publicados oficialmente. SEM VÍRGULAS nos campos nome e local — usar hífen.,,,,,,
 #FORMATO: [NOME]<br>[LOCAL],DIA_INÍCIO,MÊS_INÍCIO,ANO_INÍCIO,DIA_FIM,MÊS_FIM,ANO_FIM
 
-🌊 <i><b>Surf (WSL) MEO Rip Curl Pro Portugal — Etapa do Championship Tour</b></i><br><i><b>Praia dos Supertubos - Peniche - Portugal</b></i>,16,10,2026,25,10,2026
-
-⏱️ Formula 1 [Grande Prémio do Qatar — Treino Livre 3]<br>Lusail International Circuit - Qatar,28,11,2026,,,
-⏱️ Formula 1 [Grande Prémio do Qatar — Qualificação]<br>Lusail International Circuit - Qatar,28,11,2026,,,
-⏱️ MotoGP [Grande Prémio de Valência — Treino Livre 2]<br>Circuit Ricardo Tormo - Valência - Espanha,28,11,2026,,,
-⏱️ MotoGP [Grande Prémio de Valência — Qualificação Q1]<br>Circuit Ricardo Tormo - Valência - Espanha,28,11,2026,,,
-⏱️ MotoGP [Grande Prémio de Valência — Qualificação Q2]<br>Circuit Ricardo Tormo - Valência - Espanha,28,11,2026,,,
-🏍️ MotoGP [Grande Prémio de Valência — Sprint]<br>Circuit Ricardo Tormo - Valência - Espanha,28,11,2026,,,
-🏎️ Formula 1 [Grande Prémio do Qatar — Corrida]<br>Lusail International Circuit - Qatar,29,11,2026,,,
-⏱️ MotoGP [Grande Prémio de Valência — Warm-up]<br>Circuit Ricardo Tormo - Valência - Espanha,29,11,2026,,,
-🏍️ MotoGP [Grande Prémio de Valência — Corrida]<br>Circuit Ricardo Tormo - Valência - Espanha,29,11,2026,,,
-
-⏱️ Formula 1 [Grande Prémio de Abu Dhabi — Treino Livre 1]<br>Yas Marina Circuit - Emirados Árabes Unidos,4,12,2026,,,
-⏱️ Formula 1 [Grande Prémio de Abu Dhabi — Treino Livre 2]<br>Yas Marina Circuit - Emirados Árabes Unidos,4,12,2026,,,
-⏱️ Formula 1 [Grande Prémio de Abu Dhabi — Treino Livre 3]<br>Yas Marina Circuit - Emirados Árabes Unidos,5,12,2026,,,
-⏱️ Formula 1 [Grande Prémio de Abu Dhabi — Qualificação]<br>Yas Marina Circuit - Emirados Árabes Unidos,5,12,2026,,,
-🏎️ Formula 1 [Grande Prémio de Abu Dhabi — Corrida]<br>Yas Marina Circuit - Emirados Árabes Unidos,6,12,2026,,,
 🌊 <i>Surf (WSL) WSL Finals — Banzai Pipeline Final do Championship Tour</i><br><i>Banzai Pipeline - North Shore - Havai - EUA</i>,8,12,2026,20,12,2026
-⏱️ WorldSBK [Teste Oficial de Valência]<br>Circuit Ricardo Tormo - Valência - Espanha,9,12,2026,10,12,2026
-⛵ <i><b>Vela & Navegação Regata de Natal IOM (Vela Radio-Controlada)</b></i><br><i><b>Campo de Regatas da Marina da Póvoa - Póvoa de Varzim - Portugal</b></i>,12,12,2026,,,
 
-🏁 Rally & WRC Dakar 2027 — 1.ª prova do Mundial de Rally-Raid (partida em Portugal e chegada em Marrocos)<br>Loulé-Faro - Portugal e Marrakech - Marrocos,9,1,2027,23,1,2027
+⏱️ Rally & WRC [Dakar 2027 — Parque de Assistência abre]<br><b>Estádio Algarve - Loulé-Faro - Portugal</b>,5,1,2027,,,
+⏱️ Rally & WRC [Dakar 2027 — Verificações Administrativas e Técnicas]<br><b>Estádio Algarve - Loulé-Faro - Portugal</b>,6,1,2027,8,1,2027
+⏱️ Rally & WRC [Dakar 2027 — Prólogo 30 km]<br><b>Estádio Algarve - Loulé-Faro - Portugal</b>,9,1,2027,,,
+🏁 Rally & WRC Dakar 2027 — Etapa 1 Loulé (partida do Dakar em Portugal)<br><b>Loulé-Faro - Portugal</b>,10,1,2027,,,
+🏁 Rally & WRC Dakar 2027 — Etapas em Marrocos (Bouarfa - Zagora - Agadir) até à chegada<br>Marraquexe - Marrocos,11,1,2027,23,1,2027
+⏱️ Rally & WRC [Rallye Monte-Carlo — Shakedown Gap]<br>Gap - Alpes da Alta Provença - França,20,1,2027,,,
+🏁 Rally & WRC Rallye Monte-Carlo — Abertura do WRC 2027 (95.ª edição)<br>Mónaco - Alpes - França,21,1,2027,24,1,2027
+
+⏱️ WorldSBK [Teste Oficial — Phillip Island]<br>Phillip Island Grand Prix Circuit - Austrália,15,2,2027,16,2,2027
+⏱️ WorldSBK [Phillip Island — Treino Livre 1]<br>Phillip Island Grand Prix Circuit - Austrália,19,2,2027,,,
+⏱️ WorldSBK [Phillip Island — Treino Livre 2]<br>Phillip Island Grand Prix Circuit - Austrália,19,2,2027,,,
+⏱️ WorldSBK [Phillip Island — Treino Livre 3]<br>Phillip Island Grand Prix Circuit - Austrália,20,2,2027,,,
+⏱️ WorldSBK [Phillip Island — Superpole]<br>Phillip Island Grand Prix Circuit - Austrália,20,2,2027,,,
+🏍️ WorldSBK [Phillip Island — Corrida 1]<br>Phillip Island Grand Prix Circuit - Austrália,20,2,2027,,,
+⏱️ WorldSBK [Phillip Island — Warm-up]<br>Phillip Island Grand Prix Circuit - Austrália,21,2,2027,,,
+🏍️ WorldSBK [Phillip Island — Superpole Race]<br>Phillip Island Grand Prix Circuit - Austrália,21,2,2027,,,
+🏍️ WorldSBK [Phillip Island — Corrida 2]<br>Phillip Island Grand Prix Circuit - Austrália,21,2,2027,,,
